@@ -7,19 +7,9 @@ using Microsoft.Extensions.AI;
 using Microsoft.Agents.AI.Workflows;
 using Microsoft.Agents.AI.Workflows.Specialized.Magentic;
 
-Console.Write("Enter the required task (e.g., define the word 'bork'): ");
-var task = Console.ReadLine()?.Trim();
-if (string.IsNullOrWhiteSpace(task))
-{
-    Console.Error.WriteLine("A task is required.");
-    return 1;
-}
-
-var deploymentName = "gpt-5";
-var endpointVariable = "endpoint_" + deploymentName;
-var endpoint = Environment.GetEnvironmentVariable(endpointVariable)
-    ?? Environment.GetEnvironmentVariable(endpointVariable, EnvironmentVariableTarget.User)
-    ?? throw new InvalidOperationException($"Azure project endpoint is not set in {endpointVariable}.");
+var deploymentName = "gpt-5.4-mini";
+var endpoint = Environment.GetEnvironmentVariable("endpoint_" + deploymentName, EnvironmentVariableTarget.User) ?? throw new InvalidOperationException("Azure endpoint is not set.");
+endpoint = endpoint.Replace("/openai/v1/", "/");
 var credential = new AzureCliCredential();
 
 // Create the model hosting client
@@ -75,6 +65,14 @@ Workflow workflow = new MagenticWorkflowBuilder(manager)
     .WithMaxStalls(3)
     .WithMaxResets(2)
     .Build();
+
+Console.Write("Enter the required task (e.g., define the word 'bork'): ");
+var task = Console.ReadLine()?.Trim();
+if (string.IsNullOrWhiteSpace(task))
+{
+    Console.Error.WriteLine("A task is required.");
+    return 1;
+}
 
 await using StreamingRun run = await InProcessExecution.RunStreamingAsync(
     workflow,
