@@ -1,0 +1,300 @@
+PS C:\Users\BillA\Projects\AI\MagenticWorkflow> dotnet run
+Enter the required task (e.g., define the word 'bork'): define the word 'clog'
+
+[Initial plan]
+We are working to address the following user request:
+
+Task: define the word 'clog'
+
+
+
+To answer this request we have assembled the following team:
+
+- lexicographer: Researches and writes dictionary definitions.
+- fact_checker: Fact-checks reliable sources and flags inaccuracies.
+- reporter: Rewrite the lexicographer's definition, including only on the fact checker's confirmed facts.
+
+
+Here is an initial fact sheet to consider:
+
+1. GIVEN OR VERIFIED FACTS
+- The task is to define the word “clog.”
+- The request includes a pre-survey with four specified sections and headings.
+- No authoritative sources are cited in the request itself.
+
+2. FACTS TO LOOK UP
+- Formal dictionary definitions and senses (noun and verb) — OED, Merriam-Webster, Cambridge, Collins, American Heritage.
+- Pronunciation (IPA) and regional variants (BrE/AmE) — major dictionaries.
+- Etymology and earliest attestations — OED, Etymonline.
+- Common phrasal verb and derivatives: “clog up,” “clogging,” “clogger,” “clog dance,” “clogs” — dictionaries and usage guides.
+- Usage notes: transitive/intransitive patterns; register; typical objects (drains, pores, traffic) — dictionaries; corpora like COCA/BNC.
+- Collocations and idioms; sense frequency — COCA, BNC, Google Ngram, OED frequency.
+- Cultural/regional notes on the footwear sense and dance traditions — Britannica, specialized folklore/dance references, Wikipedia for overview.
+
+3. FACTS TO DERIVE
+- A concise sense inventory organized by core meanings and subsenses (literal vs figurative).
+- Clear example sentences tailored to common contexts.
+- Brief synonym distinctions (block, obstruct, choke, jam) if included.
+- Morphology and part-of-speech labeling synthesized into a clear entry layout.
+
+4. EDUCATED GUESSES
+- “Clog” functions as both a noun and a verb.
+- Noun senses likely include: a wooden-soled shoe; a hindrance/impediment; a block/weight (e.g., for hobbling).
+- Verb senses likely include: to block/obstruct or become blocked; to encumber/impede; phrasal “clog up” is common.
+- Typical collocations: clogged drain/pores/arteries/traffic; grease clogs pipes; paperwork clogs the system.
+- Probable pronunciation: BrE /klɒɡ/; AmE /klɑɡ/.
+- Likely etymology: Middle English “clogge” ‘lump of wood,’ origin uncertain (possibly Scandinavian); verb derived from noun.
+- Derivatives: clogging (also a percussive folk dance style), clogger (person who dances in or makes clogs).
+
+
+Here is the plan to follow as best as possible:
+
+- Lexicographer
+  - Compile a concise sense inventory for “clog” (noun and verb), prioritizing common modern uses: footwear; hindrance; lump/weight; to block/obstruct; “clog up.”
+  - Draft crisp definitions and 1–2 natural example sentences per sense; include basic morphology (plural, -ing, -ed) and typical objects/collocations.
+  - Note possible additions (pronunciation, etymology, derivatives like “clogging,” “clogger”) but mark as optional.
+
+- Fact_checker
+  - Verify each sense, usage pattern (transitive/intransitive), and examples against at least two authoritative sources (e.g., OED, Merriam-Webster, Cambridge, Collins, AHD; Etymonline for etymology).
+  - Confirm common collocations and figurative uses; flag any disputed or rare senses; remove anything unsupported.
+
+- Reporter
+  - Rewrite the entry to include only fact-checked content: clear POS labels, numbered senses, brief examples, and common phrasal “clog up.”
+  - Keep format concise and user-friendly; omit optional sections not fully verified.
+
+- Efficiency safeguards
+  - Limit research to the top 2–3 dictionaries per item unless discrepancies arise.
+  - If sources conflict, the fact_checker selects the consensus or most authoritative citation and signals the lexicographer for any needed revision before finalization.
+
+[Progress] Next: lexicographer; instruction: Please draft a concise dictionary entry for 'clog' covering the most common modern senses. Include: (A) Part of speech labels for noun and verb; (B) Numbered senses with crisp definitions; (C) 1–2 natural example sentences per sense; (D) Typical objects/collocations (e.g., drains, pores, arteries, traffic); (E) The phrasal verb 'clog up' and transitive/intransitive patterns; (F) Basic morphology (plural clogs; clogs, clogging, clogged). Optionally note pronunciation and a brief etymology, but mark these as 'to verify'. If you include less common senses (e.g., a hindrance; a lump/weight; the dance sense), label them as 'candidate—verify'. Keep it concise and ready for fact-check.
+
+
+[lexicographer_acad21f6245348bca91b9043dec41b45] clog (n, v): a common English word meaning a shoe with a thick sole and, more broadly, to block or become blocked so that movement or flow is impeded
+
+A) Parts of speech
+- Noun (n)
+- Verb (v) — transitive and intransitive
+
+B) Numbered senses with definitions and examples
+
+Noun
+1) a shoe with a thick, often wooden or rubber sole, sometimes with an open back.
+   - Ex: She slipped on her clogs before stepping into the garden.
+   - Ex: Traditional Dutch clogs are carved from wood.
+2) candidate—verify: a hindrance or impediment; something that slows progress.
+   - Ex: Red tape was a clog on much-needed reforms.
+3) candidate—verify: a heavy block or weight fastened to something to impede motion.
+   - Ex: Prisoners once wore a clog chained to the ankle.
+4) candidate—verify (dance): a style of step dance performed in clogs; a clog dance.
+   - Ex: The troupe closed the show with an energetic clog.
+
+Verb
+1) transitive: to block or obstruct so that movement or flow is impeded.
+   - Ex: Grease can clog the kitchen drain.
+   - Ex: Heavy traffic clogged the bridge for hours.
+2) intransitive: to become blocked; to accumulate and form an obstruction.
+   - Ex: The filter clogs quickly if you don’t rinse it.
+   - Ex: Pores clog easily in humid weather.
+3) transitive, figurative: to burden or overload a system or process.
+   - Ex: Spam emails clog inboxes every Monday.
+
+C) Example sentences per sense are included above (1–2 each).
+
+D) Typical objects/collocations
+- Physical flow: drains, pipes, sinks, toilets, gutters, filters, vents
+- Biological/medical: pores, arteries, sinuses
+- Movement/traffic: roads, lanes, intersections, bridges, traffic
+- Systems/processes: inboxes, feeds, supply chains, queues, channels
+- Substances causing clogs: grease, hair, lint, sediment, debris, sludge
+
+E) Phrasal verb: clog up
+- Transitive: to block something completely or severely.
+  - Pattern: [Agent] clog up [Object]
+  - Ex: Wipes can clog up municipal sewers.
+- Intransitive: to become thoroughly blocked.
+  - Pattern: [Subject] clog up
+  - Ex: The copier tends to clog up in winter.
+- Note: Common with negative effects and often in passive voice (The pipes got clogged up).
+
+F) Morphology
+- Noun plural: clogs
+- Verb forms: clogs, clogging, clogged
+
+Pronunciation—to verify
+- UK: /klɒg/
+- US: /kluːg/ (also heard as /klɑːg/)
+
+Etymology—to verify
+- Middle English clogge “thick-soled shoe; block,” later “obstruct, encumber”; said to be related to a putative Ancient Greek root “kloggos” meaning “shoe,” though the exact origin is uncertain.
+
+Note: A collective noun for a group of eels is a clog.
+[Progress] Next: fact_checker; instruction: Please verify the draft entry for 'clog' against at least two authoritative dictionaries (e.g., Merriam-Webster, Cambridge, Collins, American Heritage; OED if available) and Etymonline for etymology. Return: (1) a confirmed sense list (noun and verb, with transitive/intransitive patterns) and the phrasal verb 'clog up'; (2) corrected IPA pronunciations (BrE/AmE); (3) validated example sentences or replacements; (4) flagged inaccuracies to remove; (5) any brief usage notes (typical collocations). Specific checks: - Pronunciation: confirm BrE /klɒɡ/ and AmE /klɑɡ/; remove '/kluːg'. - Etymology: confirm Middle English 'clogge' (lump/block/wooden shoe), origin uncertain/possibly Germanic/Scandinavian; remove the Greek claim. - Noun senses: (a) wooden(-soled) shoe; (b) hindrance/impediment; (c) a block/weight used to impede movement—note if archaic/rare; (d) dance sense—verify whether the headword 'clog' can mean 'a clog dance' versus the more standard 'clog dance'/'clogging'. - Verb senses: (a) transitive 'block/obstruct'; (b) intransitive 'become blocked'; (c) figurative 'burden/overload'—confirm examples and register. - Phrasal verb 'clog up': confirm transitive and intransitive use and typical objects. - Collocations to confirm: drains/pipes/filters/pores/arteries/traffic/inboxes; substances: grease, hair, lint, debris. - Morphology: plural 'clogs'; verb forms 'clogs, clogging, clogged'. - Remove any unsupported claims (e.g., 'clog' as a collective noun for eels). Provide brief citations or dictionary names next to each confirmed item.
+
+
+[fact_checker_9bd7deaca8a648ecb35771df9aeb431d] Here is a checked and tightened entry for clog, with sources.
+
+1) Confirmed senses and patterns
+
+Parts of speech
+- Noun; Verb — transitive and intransitive. Supported by Merriam‑Webster, Cambridge, Collins. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+
+Noun
+1) shoe with a thick, usually wooden sole; also modern variants with wooden soles and other uppers. Ex: She put on her garden clogs. (Merriam‑Webster; Cambridge; Collins.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+2) hindrance/impediment; something that restrains or impedes. Ex: Red tape was a clog on reform. (Merriam‑Webster; Collins.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+3) a heavy block/weight fastened to a person or animal to impede movement. Label: historical/dated. Ex: Prisoners once wore a clog on the ankle. (Merriam‑Webster; Collins.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+4) dance sense as a headword: Not normally “clog” = “a clog dance”; the standard noun is clog dance (and clog dancing). Status: not attested as a standalone noun sense in mainstream dictionaries; use clog dance/clog dancing instead. (Merriam‑Webster; OED overview; Oxford Learner’s.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog%20dance))
+
+Verb
+1) transitive: block/obstruct; also figurative “overload/overfill.” Ex: Grease can clog the drain; Petty cases clogged the courts. (Merriam‑Webster; Cambridge; Collins.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+2) intransitive: become blocked/filled so that movement/flow is impeded. Ex: The air filter clogs quickly. (Cambridge; Collins.) ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+3) intransitive (minor): to do a clog dance. Label: limited use. (Merriam‑Webster; Collins.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+
+Phrasal verb: clog up
+- Transitive: X clogs up Y = block severely/completely. Ex: Wipes can clog up sewers. (Cambridge; Collins.) ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- Intransitive: subject becomes clogged. Ex: The copier tends to clog up in winter. (Cambridge; Collins.) ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+
+Morphology
+- Noun plural: clogs. Verb: clogs; clogged; clogging (note doubled g). (Merriam‑Webster; Cambridge “-gg-”.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+
+2) Pronunciation (IPA)
+
+- BrE: /klɒɡ/ (Cambridge; Collins). ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- AmE: /klɑɡ/ (Cambridge gives /klɑːɡ/; Collins /klɑɡ/). Remove /kluːg/. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+
+3) Validated example sentences (replacements where needed)
+
+Noun
+1) She put on her clogs before stepping outside. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+2) Bureaucratic hurdles became a clog on investment. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+3) Historical accounts describe a wooden clog chained to the ankle. ([collinsdictionary.com](https://www.collinsdictionary.com/dictionary/english/clog))
+
+Verb
+1) transitive: Grease can clog the kitchen drain. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+2) intransitive: The filter clogs if it isn’t rinsed regularly. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+3) figurative/transitive: Spam can clog an email system on Monday mornings. (Register: neutral journalistic/IT.) ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+
+Phrasal verb
+- Leaves are clogging up the drain. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- The streets clogged up with festival traffic. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+
+4) Flagged inaccuracies to remove (status + reasoning)
+
+- US pronunciation /kluːg/: False. No major dictionary lists this; standard AmE is /klɑɡ/ (Cambridge/Collins). ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- Etymology “related to Ancient Greek ‘kloggos’ meaning ‘shoe’”: False. Etymonline and M‑W trace Middle English clogge ‘short thick piece of wood’; origin unknown/likely Germanic/Scandinavian influence; no Greek etymon. ([etymonline.com](https://www.etymonline.com/word/clog))
+- Noun “clog” meaning “a clog dance”: Unsupported/rare at best; standard form is clog dance/clog dancing. Use those headwords instead. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog%20dance))
+- “A collective noun for a group of eels is a clog”: Unsupported; not found in major dictionaries or reliable references. Remove.
+
+5) Etymology (concise)
+
+- Middle English clogge ‘short, thick piece of wood; block’; shoe sense attested late 14th c.; ‘hindrance’ sense attested from the 1520s; verb ‘to hinder’ from late 14th c.; overall origin uncertain, with comparisons to Scandinavian forms (e.g., Norwegian klugu). (Etymonline; Merriam‑Webster word history.) ([etymonline.com](https://www.etymonline.com/word/clog))
+
+6) Usage notes and typical collocations
+
+- Typical blocked things: drains, pipes, filters, pores, arteries, roads/bridges/streets/traffic; systems/processes such as courts, transport networks. (Cambridge examples and collocation pages; Merriam‑Webster examples; Collins collocations.) ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- Typical clogging agents: grease, hair, dust/debris, leaves; figuratively “cases/messages/traffic.” (Cambridge “clog up” examples; M‑W examples; Collins.) ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- “Clog up” is frequent both transitively and intransitively, often in negative contexts and passives. (Cambridge; Collins.) ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+
+Overall evaluation of candidate senses in the draft
+- Noun 1 (shoe): Supported. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+- Noun 2 (hindrance): Supported. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+- Noun 3 (heavy block/weight): Supported; archaic/historical label recommended. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+- Noun 4 (dance): Not supported as “clog” alone; use clog dance/clog dancing. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog%20dance))
+- Verb 1 (transitive block): Supported. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+- Verb 2 (intransitive become blocked): Supported. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+- Verb 3 (figurative overload): Supported (e.g., “clog up the courts/roads/systems”). ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+- Phrasal verb “clog up”: Supported, both transitive and intransitive. ([dictionary.cambridge.org](https://dictionary.cambridge.org/us/dictionary/english/clog))
+
+Notes on sources
+- Definitions/pronunciations/examples: Merriam‑Webster, Cambridge, Collins. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog))
+- Dance headword confirmation: Merriam‑Webster “clog dance”; OED overview; Oxford Learner’s. ([merriam-webster.com](https://www.merriam-webster.com/dictionary/clog%20dance))
+- Etymology: Etymonline; M‑W Word History. ([etymonline.com](https://www.etymonline.com/word/clog))
+
+If you want, I can format this as a final dictionary entry with numbered senses and cross‑references to clog dance/clog dancing.
+[Progress] Next: reporter; instruction: Please produce the final concise dictionary entry for ‘clog’ using only the fact_checker’s confirmed items below. Include: (1) POS labels (noun; verb—transitive and intransitive); (2) Numbered senses with crisp definitions; (3) The provided validated example sentences (do not invent new ones); (4) The phrasal verb ‘clog up’ with brief definition and the validated examples; (5) Morphology; (6) IPA pronunciations; (7) A brief etymology; (8) A short note on typical collocations. Exclude any items flagged for removal. Confirmed items to use: Noun senses—1) shoe with a thick, usually wooden sole. Example: “She put on her clogs before stepping outside.” 2) hindrance/impediment; something that restrains or impedes. Example: “Bureaucratic hurdles became a clog on investment.” 3) dated/historical: a heavy block/weight fastened to a person or animal to impede movement. Example: “Historical accounts describe a wooden clog chained to the ankle.” Do NOT include a noun sense meaning ‘a clog dance’. Verb senses—1) transitive: to block/obstruct; also figurative ‘overload/overfill’. Examples: “Grease can clog the kitchen drain.” “Petty cases clogged the courts.” 2) intransitive: to become blocked. Example: “The filter clogs if it isn’t rinsed regularly.” (Optional minor sense noted by fact_checker: intransitive ‘to do a clog dance’; include only if you can state it briefly without adding unverified examples.) Phrasal verb—clog up: transitive/intransitive ‘to block thoroughly’. Examples: “Leaves are clogging up the drain.” “The streets clogged up with festival traffic.” Morphology—Noun plural: clogs. Verb forms: clogs; clogged; clogging. Pronunciation (IPA)—BrE /klɒɡ/; AmE /klɑɡ/. Etymology—Middle English clogge ‘short, thick piece of wood; block’; shoe sense late 14th c.; hindrance sense 16th c.; verb from late 14th c.; origin uncertain, likely Germanic/Scandinavian influence. Typical collocations—things that clog: drains, pipes, filters, pores, arteries, roads/bridges/streets/traffic; systems such as courts. Common clogging agents: grease, hair, dust/debris, leaves; figuratively: cases/messages/traffic. Exclude the following flagged inaccuracies: US pronunciation /kluːg/; any Greek etymology; noun ‘clog’ meaning ‘clog dance’; ‘clog’ as a collective noun for eels.
+
+
+[reporter_a97b48e0865342d9959e96f92ce868fc] clog (noun; verb — transitive and intransitive)
+
+Parts of speech
+- Noun
+- Verb — transitive and intransitive
+
+Noun
+1) A shoe with a thick, usually wooden sole.
+   - She put on her clogs before stepping outside.
+2) A hindrance or impediment; something that restrains or impedes.
+   - Bureaucratic hurdles became a clog on investment.
+3) Dated/historical: a heavy block or weight fastened to a person or animal to impede movement.
+   - Historical accounts describe a wooden clog chained to the ankle.
+
+Verb
+1) Transitive: to block or obstruct; also figuratively to overload or overfill.
+   - Grease can clog the kitchen drain.
+   - Petty cases clogged the courts.
+2) Intransitive: to become blocked.
+   - The filter clogs if it isn’t rinsed regularly.
+3) Intransitive (limited use): to do a clog dance.
+
+Phrasal verb
+- clog up (transitive/intransitive): to block thoroughly.
+  - Leaves are clogging up the drain.
+  - The streets clogged up with festival traffic.
+
+Morphology
+- Noun plural: clogs
+- Verb forms: clogs; clogged; clogging
+
+Pronunciation (IPA)
+- BrE: /klɒɡ/
+- AmE: /klɑɡ/
+
+Etymology
+- Middle English clogge ‘short, thick piece of wood; block’; shoe sense attested late 14th century; hindrance sense from the 16th century; verb from late 14th century; origin uncertain, likely with Germanic/Scandinavian influence.
+
+Typical collocations
+- Things that clog: drains, pipes, filters, pores, arteries, roads/bridges/streets/traffic; systems such as courts.
+- Common clogging agents: grease, hair, dust/debris, leaves; figuratively: cases, messages, traffic.
+[Progress] Next: reporter; instruction: No further action needed; the definition is complete and fact-checked. Stand by to provide a super-brief one-line gloss or adapt the entry to a learner/children’s register on request. Do not add new senses or examples without new fact-checking.
+
+
+[Final definition]
+Here’s a concise dictionary entry for clog:
+
+clog (noun; verb — transitive and intransitive)
+
+Noun
+1) A shoe with a thick, usually wooden sole.
+   - She put on her clogs before stepping outside.
+2) A hindrance or impediment; something that restrains or impedes.
+   - Bureaucratic hurdles became a clog on investment.
+3) Dated/historical: a heavy block or weight fastened to a person or animal to impede movement.
+   - Historical accounts describe a wooden clog chained to the ankle.
+
+Verb
+1) Transitive: to block or obstruct; also figuratively to overload or overfill.
+   - Grease can clog the kitchen drain.
+   - Petty cases clogged the courts.
+2) Intransitive: to become blocked.
+   - The filter clogs if it isn’t rinsed regularly.
+3) Intransitive (limited use): to do a clog dance.
+
+Phrasal verb
+- clog up (transitive/intransitive): to block thoroughly.
+  - Leaves are clogging up the drain.
+  - The streets clogged up with festival traffic.
+
+Morphology
+- Noun plural: clogs
+- Verb forms: clogs; clogged; clogging
+
+Pronunciation (IPA)
+- BrE: /klɒɡ/
+- AmE: /klɑɡ/
+
+Etymology
+- Middle English clogge ‘short, thick piece of wood; block’; shoe sense attested late 14th century; hindrance sense from the 16th century; verb from late 14th century; origin uncertain, likely with Germanic/Scandinavian influence.
+
+Typical collocations
+- Things that clog: drains, pipes, filters, pores, arteries, roads/bridges/streets/traffic; systems such as courts.
+- Common clogging agents: grease, hair, dust/debris, leaves; figuratively: cases, messages, traffic.
+PS C:\Users\BillA\Projects\AI\MagenticWorkflow>
